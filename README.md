@@ -1,2 +1,2 @@
-# ATC-For-Project-Flight
-A Working AI Voice for ATC Interactions in Project Flight
+# ATC For Project Flight
+A Lightweight AI Voice for ATC Interactions in Project Flight
